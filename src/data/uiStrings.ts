@@ -18,7 +18,6 @@ export const UI_STRINGS = {
     learning: { en: 'Learning Center', ar: 'مركز التعلم' },
     lab: { en: '3D PC Lab', ar: 'مختبر 3D' },
     articles: { en: 'Articles', ar: 'المقالات' },
-    mail: { en: 'Gmail', ar: 'البريد' },
     startLearning: { en: 'Start Learning', ar: 'ابدأ التعلم' },
   },
   hero: {
